@@ -21,7 +21,7 @@ Kainos (Workday Practice Team), Germany (remote) | July 2023 to present
 ### Power User Workday
 Ariston Climate Systems GmbH, Mainburg, Germany | April 2020 to June 2023
 
-- Supported the ongoing development and administration of an international Workday environment in collaboration with HR stakeholders across subsidiaries. Configured and improved Core HCM and Recruiting processes throughout the employee lifecycle, including staffing and candidate management.
+- **Supported the ongoing development and administration of an international Workday environment in collaboration with HR stakeholders across subsidiaries.** Configured and improved Core HCM and Recruiting processes throughout the employee lifecycle, including staffing and candidate management.
 - Built reports and dashboards, maintained security permissions and supported integration troubleshooting and payroll data reconciliation.
 - Provided end-user support, bilingual documentation and training; prioritised change requests and implemented release-related enhancements.
 
